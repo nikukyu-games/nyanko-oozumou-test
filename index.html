@@ -988,6 +988,8 @@ html,body{overscroll-behavior:none;position:fixed;inset:0;width:100%}
 #npEat .ef{margin-top:2cqw;background:#fff8e6;color:#5a2a10;border-radius:3cqw;padding:2cqw 4cqw;font-weight:900;font-size:3.8cqw;text-align:center;line-height:1.6;font-family:sans-serif}
 #gNpB{position:absolute;left:2cqw;top:30cqw;width:24cqw;z-index:3;cursor:pointer;filter:drop-shadow(0 1cqw 1cqw #0008);animation:npBob 2s ease-in-out infinite}
 @keyframes npBob{50%{transform:translateY(-1.2cqw)}}
+.body{overflow-x:hidden}
+.tNo,.tNm,.tTx:not(.lv):not(.xL){overflow:hidden}.tTx>div{overflow:hidden}
 /* ===== 12月イベント「拾った子猫を育てよう」 ===== */
 #ev12{background:url(img/jinja_bg.webp?v=1) center/cover}
 #ev12 .body{padding:0;overflow:hidden}
@@ -1112,6 +1114,71 @@ html,body{overscroll-behavior:none;position:fixed;inset:0;width:100%}
 .hkSet .pv{display:flex;width:30cqw}.hkSet .pv .stI{width:12cqw;margin-right:-3cqw}
 .hkSet .tx{flex:1;min-width:0;color:#fff3c4}.hkSet .t{font-weight:900;font-size:3.6cqw;white-space:nowrap}.hkSet .sb{font-size:2.7cqw;color:#d8c2ea}
 .hkSet .btn{flex:none;font-size:3.2cqw;padding:1.6cqw 2.4cqw;white-space:nowrap}.hkSet .pv{flex:none;width:26cqw}.hkSet .pv .stI{width:11cqw}
+
+#csBadge{position:absolute;left:3cqw;top:13.2cqw;z-index:5;font-size:2.7cqw;font-weight:bold;padding:.7cqw 2.2cqw;border-radius:5cqw;border:.35cqw solid rgba(255,255,255,.6);box-shadow:0 .4cqw 1cqw rgba(0,0,0,.35);cursor:pointer;white-space:nowrap;line-height:1.3}
+#csBadge.ok{background:rgba(40,120,70,.88);color:#e8ffe8}
+#csBadge.ng{background:rgba(200,90,20,.92);color:#fff;animation:csBlink 1.6s ease-in-out infinite}
+#csBadge.wait{background:rgba(60,60,80,.8);color:#ddd}
+@keyframes csBlink{50%{opacity:.6}}
+
+.ksCode{margin:2cqw auto;padding:2.4cqw 2cqw;border:.5cqw dashed #c9a23a;border-radius:2cqw;background:#fff6d8;text-align:center}
+.ksCode b{display:block;font-size:9cqw;letter-spacing:.15em;color:#5a2a0a;font-family:serif}
+
+.ksh.kshN{background-image:url(img/kesho_ny.webp?v=1);background-size:300% 200%}
+#xgBan{position:absolute;left:3cqw;top:104cqw;width:17cqw;z-index:4;cursor:pointer;border-radius:3cqw;box-shadow:0 1cqw 2cqw #000a;border:.5cqw solid #ffd34d;animation:xgBob 2.2s ease-in-out infinite}
+#xgBan img{width:100%;display:block;border-radius:2.4cqw}
+#xgBan .nw{position:absolute;top:-2.4cqw;right:-2cqw;background:#e5333f;color:#fff;font-size:2.6cqw;font-weight:900;border-radius:3cqw;padding:.2cqw 1.6cqw;font-family:sans-serif;box-shadow:0 .4cqw 0 #8a1020}
+@keyframes xgBob{50%{transform:translateY(-1cqw)}}
+.xgPt{position:absolute;width:12cqw;pointer-events:none;z-index:6;animation:xgPt .8s ease-in-out infinite alternate;filter:drop-shadow(0 .6cqw .8cqw #0008)}
+@keyframes xgPt{from{transform:translate(0,0)}to{transform:translate(-1.6cqw,-1.6cqw)}}
+#xgBan .xgPt{right:-9cqw;bottom:-8cqw}
+#xgTree{position:absolute;left:50%;transform:translateX(-50%);top:47cqw;width:38cqw;pointer-events:none;filter:drop-shadow(0 1cqw 1.5cqw #0009)}
+#xg .body{text-align:center;padding-bottom:6cqw}
+.xgTop{width:78cqw;display:block;margin:1cqw auto 0;filter:drop-shadow(0 1.4cqw 2cqw #0009)}
+.xgTop.ny{width:58cqw}
+.xgPer{display:inline-block;margin:1.4cqw 0;background:#5a0f1a;color:#ffe08a;font-weight:900;font-size:3.4cqw;border-radius:3cqw;padding:.6cqw 3cqw;border:.4cqw solid #ffd34d}
+.xgB{display:flex;gap:3cqw;justify-content:center;margin:2cqw 0;position:relative}.xgB .btn{font-size:4cqw}
+.xgB .xgPt{right:14cqw;top:6cqw}
+.xgLine{display:grid;grid-template-columns:repeat(4,1fr);gap:1.6cqw;margin:2cqw 1cqw;background:rgba(0,0,0,.25);border-radius:3cqw;padding:2cqw}
+.xgLine .h{grid-column:1/-1;color:#ffd96a;font-weight:900;font-size:3.4cqw}
+.xgLine .it{position:relative;text-align:center;font-size:2.5cqw;color:#fff3c4;line-height:1.3}
+.xgLine .it .im{width:100%;aspect-ratio:1;display:flex;align-items:flex-end;justify-content:center}
+.xgLine .it .im>*{max-width:100%;max-height:100%}.xgLine .it .card{width:78%}.xgLine .it .ksh{width:70%}
+.xgLine .it .pr{color:#ff9cd8;font-weight:900}
+.xgRate{font-size:2.8cqw;color:#d8c2ea;line-height:1.6;margin:0 2cqw}
+.xgDeco{display:flex;justify-content:space-between;align-items:flex-end;margin:2cqw 1cqw 0}.xgDeco img{width:40%}
+.xgRes{display:grid;grid-template-columns:repeat(5,1fr);gap:1.4cqw;margin:2cqw 1cqw}
+.xgRes .r{position:relative;background:rgba(255,255,255,.08);border:.4cqw solid #6b3a8c;border-radius:2.4cqw;padding:1cqw .6cqw;font-size:2.3cqw;color:#fff3c4;line-height:1.25;animation:npPop .4s cubic-bezier(.3,1.6,.5,1) both;min-width:0}
+.xgRes .r.hit{border-color:#ffd34d;box-shadow:0 0 1.6cqw #ffd34d;background:rgba(255,210,80,.16)}
+.xgRes .r .im{height:16cqw;display:flex;align-items:flex-end;justify-content:center}.xgRes .r .im img{max-height:100%;max-width:100%}
+.xgRes .r .card{width:84%}.xgRes .r .ksh{width:70%}
+.xgRes .r .bd{position:absolute;top:-1.6cqw;left:50%;transform:translateX(-50%);background:#e5333f;color:#fff;font-weight:900;font-size:2.3cqw;border-radius:1.6cqw;padding:0 1.2cqw;white-space:nowrap}
+.xgRes .r .t{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#xgOv{position:absolute;inset:0;z-index:72;background:rgba(20,6,30,.92);display:none;align-items:center;justify-content:center;flex-direction:column}
+#xgOv.on{display:flex}
+#xgOv .cap{width:80cqw;border-radius:4cqw;box-shadow:0 0 6cqw rgba(255,210,80,.6)}
+#xgOv .tx{color:#ffe08a;font-weight:900;font-size:6cqw;margin-top:3cqw;font-family:sans-serif;text-shadow:0 .5cqw 0 #6a1030}
+#xgOv .oto{display:flex;gap:3cqw;justify-content:center;margin-top:3cqw}
+#xgOv .oto img{width:25cqw;cursor:pointer;filter:drop-shadow(0 1cqw 1.5cqw #000a);transition:transform .2s;animation:xgBob 1.6s ease-in-out infinite}
+#xgOv .oto img:nth-child(2){animation-delay:.3s}#xgOv .oto img:nth-child(3){animation-delay:.6s}
+#xgOv .oto img.sel{transform:scale(1.15) rotate(-4deg)}#xgOv .oto img.off{opacity:.3}
+#xgOv .res{margin-top:3cqw;background:#fff8e6;color:#5a2a10;border-radius:3cqw;padding:2.4cqw 5cqw;font-weight:900;font-size:4.4cqw;text-align:center;line-height:1.6;font-family:sans-serif;animation:npPop .4s both}
+#xgOv .kit{width:30cqw;margin-top:2cqw}
+.xgZ .cell .lim{position:absolute;left:0;right:0;bottom:-.4cqw;font-size:2.2cqw;color:#ff9cd8;font-weight:900}
+
+/* 立ち合いカットイン */
+#tCut{position:absolute;inset:0;z-index:16;display:none;align-items:center;justify-content:center;background:rgba(12,4,20,.6);cursor:pointer;overflow:hidden}
+#tCut.on{display:flex}
+#tCut .tcBand{position:relative;width:100%;height:80cqw;clip-path:polygon(0 6%,100% 0,100% 94%,0 100%);display:flex;align-items:center;justify-content:center;
+ background:repeating-linear-gradient(100deg,rgba(255,255,255,.07) 0 3cqw,transparent 3cqw 9cqw),radial-gradient(ellipse at 50% 55%,#c8324a 0%,#6a1236 55%,#2a0820 100%);
+ border-top:1.2cqw solid #ffd34d;border-bottom:1.2cqw solid #ffd34d;box-shadow:0 0 6cqw rgba(255,180,60,.5);animation:tcIn .28s cubic-bezier(.2,1.4,.4,1) both}
+#tCut.ku .tcBand{background:repeating-linear-gradient(100deg,rgba(255,255,255,.1) 0 3cqw,transparent 3cqw 9cqw),radial-gradient(ellipse at 50% 55%,#ffcf4a 0%,#e0602a 45%,#5a1020 100%)}
+#tCut .tcBand img{width:94cqw;flex:none;filter:drop-shadow(0 1.4cqw 1.6cqw rgba(0,0,0,.55))}
+#tcTx{position:absolute;left:0;right:0;bottom:27%;white-space:nowrap;text-align:center;font-family:serif;font-weight:900;font-size:11cqw;color:#fff;letter-spacing:.06em;paint-order:stroke fill;
+ -webkit-text-stroke:1.4cqw #5a0f1a;text-shadow:0 1cqw 0 #5a0f1a,0 0 3cqw rgba(255,200,80,.9);animation:tcTx .35s cubic-bezier(.2,1.6,.4,1) both}
+#tCut.ku #tcTx{font-size:8.6cqw;color:#ffe36a;letter-spacing:0}
+@keyframes tcIn{from{transform:scaleY(0)}to{transform:scaleY(1)}}
+@keyframes tcTx{from{transform:scale(2.2);opacity:0}to{transform:scale(1);opacity:1}}
 </style>
 </head>
 <body>
@@ -1137,6 +1204,7 @@ html,body{overscroll-behavior:none;position:fixed;inset:0;width:100%}
     <div id="hCat" class="sprite"></div>
     <div id="bubble">ごっつぁんです</div>
     <div id="bashoTag"></div>
+    <div id="csBadge" class="wait">☁ 確認中…</div>
     <div id="topbar">
       <div id="heyaName"><span id="hName">にゃんこ部屋</span><small id="hRank">序ノ口</small></div>
       <div class="pill" id="pCoin"><img src="img/btn41_coin.webp?v=5" alt=""><span id="coin">0</span></div>
@@ -1192,6 +1260,7 @@ html,body{overscroll-behavior:none;position:fixed;inset:0;width:100%}
 
   <!-- ガチャ -->
 <section id="npShop" class="screen panelScreen hide"><div class="head"><img class="back" src="img/btn30_modoru.webp?v=5" alt="戻る">にゃんペロ屋</div><div class="body" id="npSBody"></div></section>
+<section id="xg" class="screen panelScreen hide"><div class="head"><img class="back" src="img/btn30_modoru.webp?v=5" alt="戻る"><span id="xgTt">季節ガチャ</span></div><div class="body" id="xgBody"></div></section>
 <section id="npGacha" class="screen panelScreen hide"><div class="head"><img class="back" src="img/btn30_modoru.webp?v=5" alt="戻る">にゃんペロガチャ</div><div class="body" id="npGBody"></div></section>
   <section id="gacha" class="screen hide">
     <div class="head"><img class="back" src="img/btn30_modoru.webp?v=5" alt="戻る">力士ガチャ</div>
@@ -1236,7 +1305,7 @@ html,body{overscroll-behavior:none;position:fixed;inset:0;width:100%}
     <div id="pawCut"><div class="hs" id="hsP"></div><div class="hs" id="hsR"></div><span class="lb"></span><b></b></div>
 <div id="gyKaku"><div class="bg"></div><div class="ry"></div><div class="fl"></div><div id="gySp"></div><div class="t1">軍配確定！</div><div class="t2">行司が見とどけた！勝ちが決まったにゃ</div></div>
     <div id="kimaCard"></div>
-    <div id="tachi"><img src="img/tachiai.webp?v=5" alt=""><div>はっけよい！</div></div>
+    <div id="tachi"><img src="img/tachiai.webp?v=5" alt=""><div>はっけよい！</div></div><div id="tCut"><div class="tcBand"><img id="tcImg" alt=""></div><div id="tcTx"></div></div>
   </section>
 
   <!-- 番付表 -->
@@ -1265,7 +1334,7 @@ html,body{overscroll-behavior:none;position:fixed;inset:0;width:100%}
     <div class="pHint">画面をタップしてもりあげよう！</div>
     <div class="pBot"><div class="btn" id="pNext">次の動画 ▶</div><div class="btn gold" id="pBall">🪩 ミラーボール</div></div></div>
   <div id="npEat"></div>
-<div id="e12Ov"></div>
+<div id="e12Ov"></div><div id="xgOv"></div>
 <div id="stPal"><div class="x" id="stX">×</div><div class="tabs2"><div data-s="0" class="on">茶トラ</div><div data-s="1">ハチワレ</div><div data-s="2">肉球・相撲</div><div data-s="3" id="stTabE12">12月</div></div><div class="g" id="stG"></div></div>
   <div id="toast"></div>
 </div></div>
@@ -1274,10 +1343,11 @@ html,body{overscroll-behavior:none;position:fixed;inset:0;width:100%}
 'use strict';
 // ================= データ =================
 const NAMES=['キジトラ','白猫','ハチワレ','茶トラ','三毛猫','黒猫','サバトラ','茶白','キジ白','サビ猫','アメショ','ブリショ','スコティッシュF','スコティッシュS','マンチカン','メインクーン','ノルウェージャン','ラグドール','ペルシャ','エキゾチック','シャム','トンキニーズ','バリニーズ','バーマン','バーミーズ','ロシアンブルー','シャルトリュー','コラット','シンガプーラ','オリエンタル','オリエンタルロング','アビシニアン','ソマリ','ターキッシュアンゴラ','ターキッシュバン','ジャパニーズボブテイル','アメリカンカール','アメリカンボブテイル','アメリカンワイヤー','スノーシュー','エジプシャンマウ','オシキャット','ベンガル','サバンナ','チャウシー','セレンゲティ','トイガー','ピクシーボブ','セルカークレックス','ラパーマ','コーニッシュレックス','デボンレックス','スフィンクス','ピーターボールド','ドンスコイ','ウクライニアンレフコイ','エルフキャット','ミンスキン','ドウェルフ','ハイランダー','キムリック','マンクス','クリリアンボブテイル','ソコケ','ドラゴンリー','ヨーロピアンS','オーストラリアンミスト','エーゲキャット','ジャーマンレックス','ウラルレックス','ネヴァマスカレード','ネベロング','ラガマフィン','カオマニー','タイ','ジャワニーズ','カラーポイントS','ブルータビー','シルバータビー','ブラウンタビー','マッカレルタビー','クラシックタビー','レッドタビー','シルバーパッチド','トーティシェル','ブルークリーム','三毛（濃）','薄三毛','バイカラー','タキシード','ハーレクイン','シールポイント','ブルーポイント','ライラックポイント','フレームポイント','リンクスポイント','ブラックスモーク','シルバーシェーデッド','ゴールデンシェーデッド','招き猫'];
-const tierOf=id=>Math.floor((id-1)/5)+1;               // ★1〜★20
+const tierOf=id=>id>100?({101:20,102:19,103:20,104:19}[id]||20):Math.floor((id-1)/5)+1;               // ★1〜★20
 // ★ごとの確率（★が1つ上がるごとに0.7倍）
 const TIER_W=[];{let s=0;for(let k=0;k<20;k++){TIER_W.push(Math.pow(.7,k));s+=Math.pow(.7,k);}for(let k=0;k<20;k++)TIER_W[k]/=s;}
 const RANKS=['序ノ口','序二段','三段目','幕下','十両','前頭','小結','関脇','大関','横綱'];
+NAMES.push('イリオモテヤマネコ','ツシマヤマネコ','マヌルネコ','スナネコ');
 const GROW_IDS=[5,3,2,16,21,13,8,19,53,6,10,18,20,12];  // 出世の絵がある猫
 const PERS=[
  {n:'努力家',d:'稽古の伸びが1.3倍'},
@@ -1307,12 +1377,13 @@ const KESHO=[
  ['大鷲',1500,6,0,0,6,''],['桜の城',1200,5,0,5,0,''],['藤の花',1000,5,0,0,0,'nat'],['牡丹',1000,5,0,0,0,'coin'],['昇り龍',2500,8,0,4,0,''],
  ['千客万来',2000,4,0,0,0,'coin2'],['麒麟',3500,12,0,0,0,''],['観音',2800,8,0,0,0,'nat2'],['破邪顕正',3200,9,6,0,0,''],['金鯱',4000,13,0,0,0,''],
  ['家紋',1800,7,0,6,0,''],['獅子舞',2200,8,0,0,6,''],['鶴亀',3000,7,0,0,0,'exp2'],['歌舞伎',3600,10,0,4,4,''],['芸妓',5000,15,0,0,0,''],
- ['にゃんペロ祭・まぐろかつお',0,12,4,0,0,'exp','ev'],['にゃんペロ祭・ささみ',0,12,0,0,4,'coin','ev'],['にゃんペロ祭・まぐろ海鮮',0,12,0,4,0,'nat','ev'],['にゃんペロ祭・とりささみほたて',0,14,0,0,0,'exp2','ev']];
+ ['にゃんペロ祭・まぐろかつお',0,12,4,0,0,'exp','ev'],['にゃんペロ祭・ささみ',0,12,0,0,4,'coin','ev'],['にゃんペロ祭・まぐろ海鮮',0,12,0,4,0,'nat','ev'],['にゃんペロ祭・とりささみほたて',0,14,0,0,0,'exp2','ev'],
+ ['お正月・富士に梅',0,12,0,0,0,'exp2','ny'],['お正月・招き猫',0,10,0,0,0,'coin2','ny'],['お正月・龍',0,14,4,0,0,'','ny'],['お正月・鶴に松',0,12,0,0,0,'nat2','ny'],['お正月・だるま',0,12,0,4,0,'','ny'],['お正月・一富士二鷹三茄子',0,16,0,0,0,'exp2','ny']];
 const OMAKE={exp:'経験+20%',exp2:'経験+40%',coin:'取組のコイン+20%',coin2:'取組のコイン+50%',nat:'なつき度が上がりやすい',nat2:'なつき度がぐんと上がりやすい'};
 function keshoOf(c){return c&&c.kesho!=null&&c.kesho>=0?KESHO[c.kesho]:null;}
 function keshoMul(c,a){const k=keshoOf(c);if(!k)return 1;return 1+(k[2]+[k[3],k[4],k[5]][a])/100;}
 function keshoDesc(i){const k=KESHO[i];const t=[`強さ+${k[2]}%`];if(k[3])t.push(`押す+${k[3]}%`);if(k[4])t.push(`組む+${k[4]}%`);if(k[5])t.push(`引く+${k[5]}%`);if(k[6])t.push(OMAKE[k[6]]);return t.join('・');}
-function keshoEl(i){const d=document.createElement('div');d.className='ksh';d.style.backgroundPosition=`${(i%5)/4*100}% ${Math.floor(i/5)/4*100}%`;return d;}
+function keshoEl(i){const d=document.createElement('div');d.className='ksh';if(i>=24){d.className='ksh kshN';const j=i-24;d.style.backgroundPosition=`${(j%3)/2*100}% ${Math.floor(j/3)*100}%`;return d;}d.style.backgroundPosition=`${(i%5)/4*100}% ${Math.floor(i/5)/4*100}%`;return d;}
 function keshoOwner(i){return ownIds().find(id=>S.cats[id].kesho===i);}
 const BASHO=[['初場所','一月・東京','01_hatsu'],['春場所','三月・大阪','02_haru'],['夏場所','五月・東京','03_natsu'],['名古屋場所','七月・愛知','04_nagoya'],['秋場所','九月・東京','05_aki'],['九州場所','十一月・福岡','06_kyushu']];
 const DAYN=['初日','二日目','三日目','四日目','五日目','六日目','千秋楽'];
@@ -1426,7 +1497,7 @@ function sfx(type){
 
 // ================= 音楽 =================
 // mp3：タイトル・ホーム・取組・優勝　／　コードで作る曲：稽古・ガチャ・ジングル
-const BGM_FILE={event:'bgm/event.mp3',title:'bgm/title.mp3',friend:'bgm/title.mp3',home:'bgm/home.mp3',bout:'bgm/bout.mp3',victory:'bgm/victory.mp3',jinja:'bgm/jinja.mp3',ev12:'bgm/ev12.mp3'};
+const BGM_FILE={event:'bgm/event.mp3',title:'bgm/title.mp3',friend:'bgm/title.mp3',home:'bgm/home.mp3',bout:'bgm/bout.mp3',victory:'bgm/victory.mp3',jinja:'bgm/jinja.mp3',xg_xmas:'bgm/xg_xmas.mp3',xg_ny:'bgm/xg_ny.mp3',ev12:'bgm/ev12.mp3'};
 const SEQ_BGM={keiko:1,gacha:1};
 let musGain=null,bgmEl=null,bgmGain=null,seqGain=null,sfxBus=null,curBgm=null,seqTimer=null,friendMode=false;
 function musicInit(){
@@ -1462,7 +1533,7 @@ function bgm(name){
 }
 function stopSeqSoon(){fadeTo(seqGain,0,.4);setTimeout(()=>{if(!SEQ_BGM[curBgm])stopSeq();},450);}
 function duck(on){fadeTo(musGain,on?.25:1,on?.15:.6);}
-const SCREEN_BGM={title:'title',home:'home',zukan:'home',heya:'home',hensei:'home',detail:'home',chankoS:'home',keikoSel:'home',event:'event',shop:'home',seiseki:'home',banzuke:'home',basho:'home',friend:'home',keiko:'keiko',gacha:'gacha',jinja:'jinja',ev12:'ev12'};
+const SCREEN_BGM={title:'title',home:'home',zukan:'home',heya:'home',hensei:'home',detail:'home',chankoS:'home',keikoSel:'home',event:'event',shop:'home',seiseki:'home',banzuke:'home',basho:'home',friend:'home',keiko:'keiko',gacha:'gacha',jinja:'jinja',xg:'xg_xmas',ev12:'ev12'};
 function screenBgm(id){if(id==='bout')bgm(friendMode?'friend':'bout');else if(SCREEN_BGM[id])bgm(SCREEN_BGM[id]);}
 
 // ---- 楽器（WebAudio）----
@@ -1646,7 +1717,7 @@ function addPExp(v){if(!(v>0))return 0;S.plv=S.plv||1;S.pexp=(S.pexp||0)+v;let u
 function homeExpHTML(){const lv=S.plv||1,e=S.pexp||0,need=needP(lv),pc=Math.min(100,e/need*100);
   return `<div class="hxR"><span class="hxN">🏯 部屋</span><span class="hxL">Lv${lv}</span><span class="hxB"><i style="width:${pc}%"></i></span><span class="hxT">あと${Math.max(0,need-e)}</span></div>`;}
 function plvInfo(){const lv=S.plv||1,e=S.pexp||0;modal(`<h3>🏯 部屋レベル Lv${lv}</h3>稽古・取組・ちゃんこをするたびに<br><b>部屋の経験</b>がたまるにゃ。<br>（猫のレベルとは別だよ）<br>稽古 +${PEXP.keiko}（新弟子期間は +${PEXP.keikoRookie}）・取組 勝ち +${PEXP.win}／負け +${PEXP.lose}・ちゃんこ +${PEXP.chanko}<br><br>いま ${e} / ${needP(lv)}（次のLvまで あと ${Math.max(0,needP(lv)-e)}）<br><br>レベルが上がるたびに<br><b>💎宝石 ${PLV_GEM}個</b>と<b>⚡体力が満タン</b>！`,[{t:'OK',c:'gold'}]);}
-function refreshHome(){refreshHUD();refreshDailyDot();refreshNews();$('hName').textContent=S.name;$('hRank').textContent='最高位 '+RANKS[topRank()];
+function refreshHome(){refreshHUD();if(typeof refreshXgHome==='function')refreshXgHome();refreshDailyDot();refreshNews();$('hName').textContent=S.name;$('hRank').textContent='最高位 '+RANKS[topRank()];
   const b=BASHO[S.basho.i];$('bashoTag').innerHTML=homeExpHTML()+`${b[0]}　${S.basho.day>=7?'千秋楽まで終了 → <b style="color:#ffd34d">本場所で結果を見てね</b>':DAYN[S.basho.day]}`+(rookie()?`<div class="rkB"><div class="rkT">🔰 新弟子期間（あと${ROOKIE_BASHO-(S.stats.bashos||0)}場所）</div><div class="rkR"><span>稽古：体力消費 <b>2</b></span><span>取組：<b>無制限</b></span><span>経験 <b>2倍</b></span></div></div>`:'');$('bashoTag').classList.toggle('rk',rookie());const hx=$('bashoTag').querySelector('.hxR');if(hx)hx.onclick=e=>{e.stopPropagation();sfx('tap');plvInfo();};}
 
 // ホームのボタン
@@ -1738,7 +1809,7 @@ const GO={
 };
 document.querySelectorAll('#home [data-go]').forEach(b=>b.addEventListener('click',e=>{e.stopPropagation();sfx('tap');GO[b.dataset.go]();}));
 $('bzBack').addEventListener('click',e=>{e.stopPropagation();show('home');});
-const RENDER={jinja:()=>renderJinja(),npShop:()=>renderNpShop(),npGacha:()=>renderNpGacha(),keikoSel:()=>renderKeikoSel(),chankoSel:()=>renderChankoSel(),chankoS:()=>renderChanko(),koubou:()=>renderKoubou(),hanko:()=>renderHanko(),event:()=>renderEvent(),ev12:()=>renderEv12(),shop:()=>renderShop(),zukan:renderZukan,heya:renderHeya,hensei:renderHensei,detail:()=>renderDetail(),basho:renderBasho,seiseki:renderSeiseki,gacha:renderGacha};
+const RENDER={xg:()=>renderXg(),jinja:()=>renderJinja(),npShop:()=>renderNpShop(),npGacha:()=>renderNpGacha(),keikoSel:()=>renderKeikoSel(),chankoSel:()=>renderChankoSel(),chankoS:()=>renderChanko(),koubou:()=>renderKoubou(),hanko:()=>renderHanko(),event:()=>renderEvent(),ev12:()=>renderEv12(),shop:()=>renderShop(),zukan:renderZukan,heya:renderHeya,hensei:renderHensei,detail:()=>renderDetail(),basho:renderBasho,seiseki:renderSeiseki,gacha:renderGacha};
 
 // ---- お金・体力の説明 ----
 function moneyInfo(kind){sfx('tap');
@@ -1778,6 +1849,7 @@ $('pHp').onclick=e=>{e.stopPropagation();moneyInfo('hp');};
 // ================= はじめて =================
 $('title').addEventListener('click',async()=>{ac();titleRun++;
   if(!S.started){
+    if(await ksAsk())return;
     S.started=true;S.cats[3]=newCat();S.dex[3]=true;S.team=[3];S.gem=100;save();
     show('home');
     await modal(`<h3>ようこそ にゃんこ大相撲へ！</h3><div style="width:40cqw;margin:0 auto">${oyaHTML(0)}</div>
@@ -1908,10 +1980,11 @@ $('gRate').onclick=()=>{let h='<h3>出る確率（1回あたり）</h3><table st
 
 // ================= 図鑑 =================
 let zTab=0;
-function renderZukan(){const B=$('zBody');B.innerHTML='';const have=Object.keys(S.dex).length;
+function renderZukan(){const B=$('zBody');B.innerHTML='';const have=Object.keys(S.dex).filter(k=>+k<=100).length;
   B.insertAdjacentHTML('beforeend',`<div class="sum">集めた力士 ${have} / 100（${Math.round(have)}%）</div>`);
-  const tabs=document.createElement('div');tabs.className='tabs';['★1-5','★6-10','★11-15','★16-20'].concat(e12ShowZukanTab()?['イベント']:[]).forEach((t,i)=>{const e=document.createElement('div');e.className='tab'+(i===zTab?' on':'');e.textContent=t;e.onclick=()=>{zTab=i;renderZukan();};tabs.appendChild(e);});{const e=document.createElement('div');e.className='tab mzT'+(zTab===9?' on':'');e.textContent='📜 名跡帳（巻物）';e.onclick=()=>{zTab=9;sfx('tap');renderZukan();};tabs.appendChild(e);}B.appendChild(tabs);
+  const tabs=document.createElement('div');tabs.className='tabs';['★1-5','★6-10','★11-15','★16-20'].concat(e12ShowZukanTab()?['イベント']:[]).forEach((t,i)=>{const e=document.createElement('div');e.className='tab'+(i===zTab?' on':'');e.textContent=t;e.onclick=()=>{zTab=i;renderZukan();};tabs.appendChild(e);});{const e=document.createElement('div');e.className='tab'+(zTab===8?' on':'');e.textContent='🎁 限定';e.onclick=()=>{zTab=8;sfx('tap');renderZukan();};tabs.appendChild(e);}{const e=document.createElement('div');e.className='tab mzT'+(zTab===9?' on':'');e.textContent='📜 名跡帳（巻物）';e.onclick=()=>{zTab=9;sfx('tap');renderZukan();};tabs.appendChild(e);}B.appendChild(tabs);
   if(zTab===9){mzShelf(B);return;}
+  if(zTab===8){xgZukan(B);return;}
   const g=document.createElement('div');g.className='grid';
   if(zTab===4&&!e12ShowZukanTab())zTab=0;
   if(zTab===4){e12ZukanTab(g);B.appendChild(g);return;}
@@ -1971,7 +2044,7 @@ function renderDetail(){const id=dId,c=S.cats[id];const B=$('dBody');B.innerHTML
   const kp=keshoOf(c);const heart=Math.round(c.nat/20);
   let h=`<div class="tBack" style="${P(40,22,185,70)}">戻る</div><div class="tTitle" style="${P(330,22,300,72)}">力士</div>
   <div class="tFig" style="${P(60,160,380,550)}"></div>
-  <div class="tNo" style="${P(492,130,420,46)}">No.${String(id).padStart(3,'0')}${c.shiko?'　'+NAMES[id-1]:''}　★${tierOf(id)}　${'☆'.repeat(c.star)}</div>
+  <div class="tNo" style="${P(492,130,420,46)}">No.${String(id).padStart(3,'0')}${c.shiko?'　'+NAMES[id-1]:''}　★${tierOf(id)}　${c.star>5?'☆×'+c.star:'☆'.repeat(c.star)}</div>
   <div class="tNm" style="${P(492,176,420,66)}"><span>${c.gen>1?`<small class="gen">${c.gen}代目</small>`:""}${nmOf(id)}</span></div>
   <div class="tRank" style="${P(492,250,156,52)}">${RANKS[c.rank]}</div>
   <div class="tTx lv" style="${P(492,322,420,40)}">Lv ${c.lv} / ${lvCap(c)}<span class="xN">${c.lv>=lvCap(c)?'上限':`経験 ${c.exp}/${needExp(c.lv)}`}</span></div>
@@ -1991,8 +2064,8 @@ function renderDetail(){const id=dId,c=S.cats[id];const B=$('dBody');B.innerHTML
     <div class="tBar" style="${P(193,y+7,491,34)}"><i class="bs" style="width:${pc(r.base)}%"></i><i class="tr" style="width:${pc(r.t)}%"></i><i class="rm" style="width:${pc(Math.max(0,r.cap-r.t))}%"></i></div>
     <div class="tVal" style="${P(700,y-2,215,58)}"><b>${r.v}</b><small>稽古 ${r.t}/${r.cap}</small></div>`;});
   const full=rows.filter(r=>r.t>=r.cap).map(r=>STATN[r.k]);
-  h+=`<div class="tNote" style="${P(100,1104,815,70)}">${full.length?`${full.join('・')}は今のレベルでは稽古しきったよ。取組やちゃんこでレベルを上げると、また伸ばせる。`:'点線のところまで、稽古でまだ伸ばせるよ。'}</div>
-  <div class="tTot" style="${P(640,1150,270,62)};white-space:nowrap;font-size:${String(power(st)).length>=4?4.1:5}cqw">総合力 ${power(st)}</div>`;
+  h+=`<div class="tNote" style="${P(100,1104,815,40)};white-space:nowrap;overflow:hidden;font-size:2.8cqw">${full.length?`${full.length===4?'ぜんぶ':full.join('・')+'は'}稽古しきったよ！レベルが上がるとまた伸びる`:'点線のところまで、稽古でまだ伸ばせるよ。'}</div>
+  <div class="tTot" style="${P(640,1150,270,62)};white-space:nowrap;font-size:${String(power(st)).length>=4?3.8:4.6}cqw">総合力 ${power(st)}</div>`;
   const petLeft=Math.max(0,c.pet+10*60000-Date.now());
   const inTeam=S.team.includes(id);
   const BT_=[[48,1250,'dbtn_kesho','ke',''],[492,1250,'dbtn_keiko','kei',''],[48,1352,'dbtn_chanko','ch',''],[492,1352,'dbtn_naderu','pet',petLeft?`あと${Math.ceil(petLeft/60000)}分`:''],[270,1454,'dbtn_shutsujo','team',inTeam?'✓出場中':'']];
@@ -2047,6 +2120,7 @@ function renderShop(){const B=$('shBody');if(!S.kesho)S.kesho=[];
     e.insertAdjacentHTML('beforeend',`<div style="min-width:0"><div class="t">${k[0]}</div><div class="d">${keshoDesc(i)}${who?`<br><span style="color:#ffd96a">${NAMES[who-1]}がつけている</span>`:''}</div></div>`);
     const r=document.createElement('div');r.className='r';
     if(own){const b=document.createElement('div');b.className='btn blue';b.textContent='つける';b.onclick=()=>pickCatFor(i);r.appendChild(b);}
+    else if(k[7]==='ny'){const b=document.createElement('div');b.className='btn gray';b.style.fontSize='3cqw';b.textContent='お正月ガチャで 出る';b.onclick=()=>{if(xgList().some(g=>g.k==='ny'))openXg('ny');else toast('お正月ガチャ（12/31〜1/7）で出るにゃ');};r.appendChild(b);}
     else if(k[7]==='ev'){const b=document.createElement('div');b.className='btn gray';b.style.fontSize='3cqw';b.textContent='にゃんペロ祭で もらえる';b.onclick=()=>{renderEvent();show('event');};r.appendChild(b);}
     else{const b=document.createElement('div');b.className='btn gold';b.innerHTML=`<img class="dmI cnI" src="img/btn41_coin.webp?v=5" alt="">${fmt(k[1])}`;if(S.coin<k[1])b.setAttribute('disabled','');b.onclick=()=>buyKesho(i);r.appendChild(b);}
     e.appendChild(r);B.appendChild(e);});}
@@ -2391,8 +2465,8 @@ async function startBout(o){
   $('bCtrl').style.visibility=o.auto?'hidden':'visible';
   show('bout');
   $('bSkip').classList.remove('on');$('bSkip').style.display='';$('bAuto').style.display='';if(!friendMode)$('bStamp').classList.remove('on');
-  await bw(500);if(!BT.fast){$('tachi').classList.add('on');const td=$('tachi').querySelector('div');td.style.animation='none';void td.offsetWidth;td.style.animation='';sfx('don');}
-  await bw(1500);$('tachi').classList.remove('on');$('bout').classList.remove('kaku');if(BT.kaku)await gyojiKaku();BT.busy=false;
+  tcPreload();await bw(500);const _tc=!BT.fast&&!BT.live;if(_tc)await tcMiai();else if(!BT.fast){$('tachi').classList.add('on');const td=$('tachi').querySelector('div');td.style.animation='none';void td.offsetWidth;td.style.animation='';sfx('don');}
+  if(!_tc)await bw(1500);$('tachi').classList.remove('on');$('bout').classList.remove('kaku');if(BT.kaku)await gyojiKaku();BT.busy=false;
   if(o.auto)autoRun();
 }
 // ---- 育ち具合とアドバイス ----
@@ -2450,6 +2524,7 @@ $('bSkip').onclick=e=>{e.stopPropagation();skipBout();};
 $('tachi').onclick=e=>{e.stopPropagation();$('tachi').classList.remove('on');};   // タップは演出を閉じるだけ（スキップは「スキップ」ボタン）
 $('bAuto').onclick=()=>{if(!BT||BT.done||BT.live)return;BT.auto=true;$('bCtrl').style.visibility='hidden';autoRun();};
 async function finish(win){
+  if(!BT.fast&&!BT.live)await tcKumi();
   BT.done=true;if(!friendMode&&BT.day!=='運営テスト')dailyAdd('bout');const R=BT.R||rnd;
   const learned=win?BT.me.c.waza:BT.opp.c.waza;
   let k=kimarite(BT.last,learned,R);let kname;
@@ -2556,7 +2631,7 @@ async function endBasho2(){const b=BASHO[S.basho.i];let html=`<h3>${b[0]} 結果
     else if(r.l>r.w)msg='負け越し（番付そのまま）';
     else msg=n<7?'途中出場（番付そのまま）':'五分（番付そのまま）';
     html+=`<div style="margin:1.4cqw 0"><b>${nmOf(id)}</b> ${r.w}勝${r.l}敗 ${starsHTML(r)}<br>${msg}<br>${RANKS[old]} → <b style="color:${c.rank>old?'#c0392b':c.rank<old?'#2c5ea8':'#333'}">${RANKS[c.rank]}</b></div>`;});
-  if(yusho){const left=KESHO.map((_,i)=>i).filter(i=>!S.kesho.includes(i)&&KESHO[i][7]!=='ev');if(left.length){const g=left[Math.floor(rnd()*left.length)];S.kesho.push(g);html+=`<div style="margin-top:2cqw;color:#c0392b"><b>優勝のほうび！</b> 化粧まわし「${KESHO[g][0]}」をもらった</div>`;}}
+  if(yusho){const left=KESHO.map((_,i)=>i).filter(i=>!S.kesho.includes(i)&&!KESHO[i][7]);if(left.length){const g=left[Math.floor(rnd()*left.length)];S.kesho.push(g);html+=`<div style="margin-top:2cqw;color:#c0392b"><b>優勝のほうび！</b> 化粧まわし「${KESHO[g][0]}」をもらった</div>`;}}
   S.gem+=gemSum;S.stats.bashos++;S.basho={i:(S.basho.i+1)%6,day:0,rec:{}};save();
   html+=`<div style="margin-top:2cqw">ほうび：宝石 +${gemSum}</div><div style="margin-top:1cqw">次は <b>${BASHO[S.basho.i][0]}</b> だにゃ</div>`;
   if(yusho||S.team.some(id=>S.cats[id].rank>0))bgm('victory');
@@ -2603,11 +2678,15 @@ async function openGift(){const oy=Math.floor(rnd()*20);
   S.gift=today();S.coin+=300;S.gem+=30;tickHP();S.hp=HP_MAX;rlog('親方の贈り物','🪙コイン 300・💎宝石 30・⚡体力満タン');save();refreshHUD();sfx('rare');
   modal(`<h3>今日の贈り物</h3><div style="width:36cqw;margin:0 auto">${oyaHTML(oy)}</div>親方からの差し入れだにゃ！<br><b>コイン300・宝石30</b><br>体力も満タンになった！`,[{t:'ごっつぁんです',c:'gold'}]);}
 function NP_ON(){return true;}   // お試し用：いつでも
-const NEWS_VER=6+(NP_ON()?1:0);
+function E12NEWS(){const d=new Date();return d.getFullYear()===2026&&d.getMonth()===11;}
+const NEWS_VER=6+(NP_ON()?1:0)+(E12NEWS()?1:0)+(xgIn(XGDEF()[0])?1:0)+(xgIn(XGDEF()[1])?2:0);
 function refreshNews(){const b=$('newsBtn');if(b)b.classList.toggle('read',(S.newsSeen||0)>=NEWS_VER);b.src=(S.newsSeen||0)>=NEWS_VER?'img/btn24b_oshirase_read.webp?v=2':'img/btn24_oshirase.webp?v=5';}
 // ---- お知らせ（更新のお知らせ）と あそびかた ----
 const NEWS=[
+ ...(xgIn(XGDEF()[1])?[{d:'12/31',t:'🎍 お正月ガチャ・お年玉',b:'12/31〜1/7は<b>お正月ガチャ</b>！限定力士マヌルネコ・スナネコと、お正月の化粧まわし6種が出るよ。1/1〜1/3はホームで<b>お年玉</b>がもらえるにゃ。'}]:[]),
+ ...(xgIn(XGDEF()[0])?[{d:'12/18',t:'🎄 クリスマスガチャ',b:'12/18〜12/25は<b>クリスマスガチャ</b>！限定力士イリオモテヤマネコ・ツシマヤマネコや、みんなで食べるケーキが出るよ。ホームの左の入口からどうぞ。'}]:[]),
  {d:'11/24',t:'🔑 引き継ぎコードをスクショしてね',b:'「設定」に、あなた専用の<b>引き継ぎコード</b>（8文字）が出るようになったよ。<b>スクショして保存</b>しておくと、データが消えたときや別のスマホに移すときに、「設定」→「💾 データの引き継ぎ」→「🔑 コードで引き継ぐ」でもとにもどせるにゃ。'},
+ ...(E12NEWS()?[{d:'12/1',t:'🐾 12月イベント「拾った子猫を育てよう」開催中！',b:'12/1〜12/31の期間限定イベント。ホームの「イベント」から、拾った子猫をお世話して育てよう。毎日のお世話でイベントスタンプや図鑑の「イベント」タブがもらえるにゃ！'}]:[]),
  ...(NP_ON()?[{d:'12/1',t:'🐟 にゃんペロ屋・にゃんペロガチャ オープン！',b:'力士工房に「にゃんペロ屋」、ガチャの画面に「にゃんペロガチャ」ができたよ。買ったらお店でその場で食べさせたり、力士の詳しい画面であげたりできるにゃ！'}]:[]),
  {d:'11/20',t:'名跡帳ができたよ',b:'図鑑の「📜 名跡帳」で、引退した関取の名跡が巻物になって並ぶよ。開くと代々の力士と、季節の名跡カードが見られる！'},
  {d:'11/20',t:'「にゃんペロ」になったよ',b:'猫のおやつの名前が「にゃんペロ」に変わったよ。にゃんペロ祭もよろしくにゃ！'},
@@ -2786,6 +2865,14 @@ function safeScroll(B,el,mode){if(!B||!el)return;const r=el.getBoundingClientRec
 (function(){const fix=e=>{const t=e&&e.target;if(t===document||t===document.documentElement||t===document.body){if(scrollX||scrollY)scrollTo(0,0);return;}
   if(t&&t.id==='stage'&&(t.scrollTop||t.scrollLeft)){t.scrollTop=0;t.scrollLeft=0;}};
   addEventListener('scroll',fix,true);document.addEventListener('focusout',()=>setTimeout(()=>{if(scrollX||scrollY)scrollTo(0,0);const s=document.getElementById('stage');if(s){s.scrollTop=0;s.scrollLeft=0;}},50));})();
+// 力士画面：長い文字を枠に収める（はみ出すと画面が横に動くため）
+function fitBox(el,min){if(!el)return;el.style.fontSize='';let fs=parseFloat(getComputedStyle(el).fontSize),lo=fs*(min||.55);let n=0;
+  while(el.scrollWidth>el.clientWidth+1&&fs>lo&&n++<30){fs*=.94;el.style.fontSize=fs+'px';}}
+function fitDetail(){const B=$('dBody');if(!B)return;B.querySelectorAll('.tNo,.tNm,.tTx>div').forEach(e=>fitBox(e,.5));
+  const t=B.querySelector('.tTx:not(.lv):not(.xL)');if(t){t.style.lineHeight='';let lh=parseFloat(getComputedStyle(t).lineHeight),n=0;while(t.scrollHeight>t.clientHeight+1&&n++<12){lh*=.95;t.style.lineHeight=lh+'px';}}
+  B.scrollLeft=0;}
+{const _rd=renderDetail;renderDetail=function(){const r=_rd.apply(this,arguments);try{fitDetail();}catch(e){}return r;};}
+addEventListener('resize',()=>{try{if($('detail')&&$('detail').classList.contains('on'))fitDetail();}catch(e){}});
 // ================= 引き継ぎコード =================
 const TC_A='ABCDEFGHJKLMNPQRSTUVWXYZ23456789';
 function tcGen(){const r=new Uint32Array(8);crypto.getRandomValues(r);return [...r].map(x=>TC_A[x%TC_A.length]).join('');}
@@ -2864,12 +2951,12 @@ function fbErr(e){const c=(e&&(e.code||e.message))||String(e);
 // ---- クラウドに保存（各自のデータ）----
 let cloudT=null,cloudOK=false;
 function cloudSave(){if(!cloudOK)return;clearTimeout(cloudT);cloudT=setTimeout(async()=>{try{const db=await fb();
-  await db.ref('saves/'+fbUid).set({data:JSON.stringify(S),updatedAt:S.updatedAt||Date.now()});}catch(e){}},2500);}
+  await db.ref('saves/'+fbUid).set({data:JSON.stringify(S),updatedAt:S.updatedAt||Date.now()});csLast=Date.now();csFail=0;}catch(e){csFail++;}csRefresh();},2500);}
 async function cloudStart(){cloudOK=false;return;   // お試し用：クラウド保存は使わない
   try{const db=await fb();const snap=await db.ref('saves/'+fbUid).once('value');const v=snap.val();
   if(v&&v.data&&(v.updatedAt||0)>(S.updatedAt||0)){const c=JSON.parse(v.data);S=Object.assign(newSave(),c);try{localStorage.setItem(KEY,JSON.stringify(S));}catch(e){}
     if(cur==='home')refreshHome();}
-  cloudOK=true;cloudSave();tcEnsure();}catch(e){cloudOK=false;}}
+  cloudOK=true;cloudSave();tcEnsure();}catch(e){cloudOK=false;}csTried=true;csRefresh();}
 function teamData(){return S.team.map(id=>{const c=S.cats[id];return{id,lv:c.lv,star:c.star,nat:c.nat,rank:c.rank,t:c.t,waza:c.waza,kesho:c.kesho==null?-1:c.kesho};});}
 function renderFriend(){const B=$('fBody');
   B.innerHTML=`<div class="sum" style="text-align:center">友だちと同じ合言葉を入れて<br>1人が「部屋を作る」、もう1人が「部屋に入る」<br><span style="color:#7ad0ff">⚡ 手合せは体力を使わないよ</span><br><span style="color:#ffd96a">🎁 ほうびの宝石は1日3回まで（今日あと${S.fDay===today()?3-(S.fCnt||0):3}回）</span></div>
@@ -2990,11 +3077,12 @@ async function playScripted(o){
   $('iL').innerHTML=infoHTML(o.me.name,o.me.id,o.me.c,stM);$('iR').innerHTML=infoHTML(o.opp.name,o.opp.id,o.opp.c,stO);
   setFighter($('fL'),o.me.id,o.me.c.rank,false);setFighter($('fR'),o.opp.id,o.opp.c.rank,true);
   $('bDay').textContent=o.day;$('bHint').textContent='';$('bLog').textContent='';setGauge(0);$('bCtrl').style.visibility='hidden';show('bout');
-  await bw(500);if(!BT.fast){$('tachi').classList.add('on');sfx('don');}await bw(1500);$('tachi').classList.remove('on');
+  tcPreload();await bw(500);if(!BT.fast)await tcMiai();$('tachi').classList.remove('on');
   let g=0;
   for(const s of o.script.steps){const myA=o.meIsHost?s.a:s.b,opA=o.meIsHost?s.b:s.a;const d=s.d*sgn;g+=d;
     const act=d>0?myA:opA;$('bLog').innerHTML=`<span style="color:#ffb3b3">${ACTN[myA]}</span> vs <span style="color:#b3c8ff">${ACTN[opA]}</span>　${d>0?o.me.name:o.opp.name}が${ACTLINE[act][s.line]}`;
     setGauge(g);sfx('hit');shake('shakeS');pawCut(d>0);await bw(1250);}
+  if(!BT.fast)await tcKumi();
   BT.done=true;const kc=$('kimaCard');kc.innerHTML='';const k=o.script.k;let kname;
   if(k.hi!==undefined){kname=HIWAZA[k.hi];kc.appendChild(hiwEl(k.hi));}else{kname=WAZA[k.w];kc.appendChild(wazaEl(k.w));}
   setGauge(o.meWin?140:-140);await bw(350);kc.classList.add('on');sfx('don');shake('shake');$('bLog').innerHTML=`決まり手は <b style="color:#ffd34d">${kname}</b>`;
@@ -3239,7 +3327,7 @@ $('gNpB').onclick=()=>{if(!NP_ON())return;sfx('tap');openNpGacha();};
   b.onclick=()=>{const np=B.querySelector('.npP')||B.querySelector('.skP');if(np)safeScroll(B,np,'start');};})();
 
 // ================= 12月イベント「拾った子猫を育てよう」 =================
-const EV12_FORCE=true;   // true＝日付に関係なく開催（テスト版で使う）
+const EV12_FORCE=false;   // true＝日付に関係なく開催（テスト版で使う）
 const E12_START='2026-12-01',E12_END='2026-12-31',E12_DAYS=31;
 const E12_RANKS=['見習い'].concat(RANKS);                       // 見習い→序ノ口…横綱
 const E12_NEED=[0,8,18,30,45,62,82,105,130,158,190];            // 番付ポイント
@@ -3400,6 +3488,144 @@ function e12HankoBind(own){if(!e12Open())return;
   document.querySelectorAll('#hkBody .hkC[data-e]:not(.own)').forEach(c=>c.onclick=async()=>{const i=+c.dataset.e;
     const k=await modal(`<h3>スタンプを買う？</h3><div class="stI e12s" style="width:36cqw;margin:2cqw auto;background-position:${e12StPos(i)}"></div>「${E12_STN[i-E12_ST0]}」<br>コイン ${E12_STP}`,[{t:'買う',c:'gold'},{t:'やめる',c:'gray'}]);
     if(k!==0)return;if(S.coin<E12_STP)return toast('コインが足りないにゃ');S.coin-=E12_STP;own.push(i);save();refreshHUD();jingle('gachaN');toast('スタンプを手に入れた！');renderHanko();});}
+
+
+// ================= クラウド保存の見える化 =================
+let csLast=0,csFail=0,csTried=false;const CS_T0=Date.now();
+function csState(){if(typeof PING_ON!=='undefined'&&KEY.indexOf('TEST')>=0)return 'test';
+  if(cloudOK&&csLast&&!csFail)return 'ok';if(cloudOK&&!csLast&&!csFail)return 'wait';if(!csTried)return 'wait';return 'ng';}
+function csRefresh(){const b=$('csBadge');if(!b)return;const st=csState();
+  b.className=st==='ok'?'ok':st==='wait'?'wait':'ng';
+  b.textContent=st==='ok'?'☁ 保存ずみ':st==='wait'?'☁ 確認中…':st==='test'?'⚠ テスト版：この端末だけ':'⚠ 保存できていない';}
+function csInfo(){const st=csState();
+  const h=st==='ok'?`<h3>☁ ちゃんと保存できているにゃ</h3>データはこのスマホと、インターネット上の両方に保存されているよ。<br>最後に保存：${new Date(csLast).toLocaleTimeString('ja-JP')}<br><br><span class="small">それでも、引き継ぎコードのスクショはとっておいてね。</span>`
+   :st==='test'?`<h3>⚠ テスト版はこのスマホだけ</h3>テスト版のデータは、インターネットには保存されないよ。<br>キャッシュを消すと元にもどせないので、大事なデータは本番で遊んでね。`
+   :st==='wait'?`<h3>☁ 保存を確認しているにゃ</h3>少し待つと「保存ずみ」に変わるよ。<br>ずっと変わらないときは、電波を確認してね。`
+   :`<h3>⚠ インターネットに保存できていないにゃ</h3>今のデータは<b>このスマホの中だけ</b>にあるよ。<br>キャッシュやWebサイトデータを消すと、<b>元にもどせなくなる</b>にゃ。<br><br>電波のよいところで開き直すか、<b>引き継ぎリンクを保存</b>しておいてね。`;
+  modal(h,st==='ok'||st==='wait'?[{t:'💾 引き継ぎを見る',c:'gold'},{t:'とじる',c:'gray'}]:[{t:'💾 引き継ぎリンクを保存',c:'red'},{t:'とじる',c:'gray'}]).then(k=>{if(k===0)openTransfer();});}
+// 保存できていない状態が続いたら、1日1回だけ知らせる
+function csWarn(){const st=csState();if(st!=='ng'&&st!=='test')return;if(st==='test')return;
+  let d='';try{d=localStorage.getItem(KEY+'_csw')||'';}catch(e){}if(d===today())return;
+  if(cur!=='home'||document.querySelector('.modal.on,#modal.on'))return;
+  try{localStorage.setItem(KEY+'_csw',today());}catch(e){}csInfo();}
+setInterval(()=>{csRefresh();if(Date.now()-CS_T0>3*60*1000)csWarn();},20000);
+document.addEventListener('click',e=>{if(e.target&&e.target.id==='csBadge'){e.stopPropagation();csInfo();}},true);
+setTimeout(csRefresh,0);
+
+
+// ================= データが消えないための対策 =================
+try{if(navigator.storage&&navigator.storage.persist)navigator.storage.persist().catch(()=>{});}catch(e){}
+// はじめて開いたとき：前に遊んでいた人には引き継ぎをすすめる
+async function ksAsk(){const k=await modal(`<h3>にゃんこ大相撲へようこそ</h3>前に遊んでいたことはある？<br><span class="small" style="color:#7a4a2a">データが消えてしまった人や、別のスマホから来た人は<br>ここで元にもどせるにゃ。</span>`,
+  [{t:'はじめて遊ぶ',c:'gold'},{t:'🔑 コードで引き継ぐ',c:'blue'},{t:'📥 リンクで引き継ぐ',c:'blue'}]);
+  if(k===1){await tcRestore();return true;}if(k===2){await tdPaste();return true;}return false;}
+// 引き継ぎコードができたら、スクショをお願いする（コードが変わったらもう一度）
+let ksBusy=false;
+async function ksCodeAsk(){if(ksBusy||!cloudOK||!S.started||!S.tcode||S.tcUid!==fbUid||S.tcShot===S.tcode)return;
+  if(cur!=='home'||$('modal').classList.contains('on'))return;ksBusy=true;
+  await modal(`<h3>📸 スクショしてね</h3>これが<b>あなたの引き継ぎコード</b>だにゃ。<div class="ksCode"><b>${tcFmt(S.tcode)}</b></div>データが消えても、別のスマホに変えても、<br>このコードで<b>元にもどせる</b>よ。<br><span class="small" style="color:#7a4a2a">（「設定」→「💾 データの引き継ぎ」でいつでも見られる）</span>`,[{t:'スクショした！',c:'gold'}]);
+  S.tcShot=S.tcode;save();ksBusy=false;}
+setInterval(ksCodeAsk,15000);
+
+
+// ================= 季節ガチャ（クリスマス・お正月）・お年玉 =================
+function XGDEF(){return [
+ {k:'xmas',n:'クリスマスガチャ',from:[12,18],to:[12,25],per:'12/18〜12/25',ban:'xg_xmas_ban',cap:'xg_xmas_cap',top:'xg_xmas_top',deco:['xg_santa1','xg_santa2'],
+  pool:[['cat',101,2],['cat',102,2],['gem',30,6],['cake',0,15],['gem',10,15],['coin',1000,30],['np',3,30]]},
+ {k:'ny',n:'お正月ガチャ',from:[12,31],to:[1,7],per:'12/31〜1/7',ban:'xg_ny_ban',cap:'xg_ny_cap',top:'xg_ny_top',deco:['xg_ny_kit','xg_ny_exo'],
+  pool:[['cat',103,2],['cat',104,2],['ksh',24,2.5],['ksh',25,2.5],['ksh',26,2.5],['ksh',27,2.5],['ksh',28,2.5],['ksh',29,2.5],['gem',10,16],['coin',1000,30],['np',3,35]]}];}
+const XG_COST={one:30,ten:300};
+function xgForce(){return KEY.indexOf('TEST')>=0||typeof renderAdmin==='function';}   // テスト版・運営用は日付に関係なく遊べる
+function xgMD(){const d=window.XG_D?new Date(window.XG_D):new Date();return [d.getMonth()+1,d.getDate()];}
+function xgIn(g){const [m,d]=xgMD(),v=m*100+d,a=g.from[0]*100+g.from[1],b=g.to[0]*100+g.to[1];return a<=b?(v>=a&&v<=b):(v>=a||v<=b);}
+function xgList(){return XGDEF().filter(g=>xgForce()||xgIn(g));}
+function xgCur(){const L=XGDEF().filter(g=>xgIn(g));return L[0]||(xgForce()?XGDEF()[xgMD()[0]===1?1:0]:null);}
+function xgG(k){return XGDEF().find(g=>g.k===k);}
+function xgOtoOn(){const [m,d]=xgMD();return (m===1&&d<=3)||(xgForce()&&!(m===1&&d<=3)&&false);}
+function xgItemName(it){const[t,v]=it;return t==='cat'?NAMES[v-1]:t==='ksh'?KESHO[v][0]:t==='tree'?'クリスマスツリー':t==='cake'?'クリスマスケーキ':t==='gem'?`宝石 ${v}`:t==='coin'?`コイン ${fmt(v)}`:`にゃんペロ ${v}本`;}
+function xgItemEl(it){const[t,v]=it;const w=document.createElement('div');w.className='im';
+  if(t==='cat')w.appendChild(catCard(v));else if(t==='ksh')w.appendChild(keshoEl(v));
+  else w.innerHTML=`<img src="img/${t==='tree'?'xg_tree':t==='cake'?'xg_cake':t==='gem'?'btn42_gem':t==='coin'?'btn41_coin':'np_0'}.webp?v=${t==='gem'||t==='coin'?5:1}" alt="">`;return w;}
+const xgHit=it=>it[0]==='cat'||it[0]==='ksh'||it[0]==='tree';
+let xgK='xmas',xgBusy=false;
+function openXg(k){xgK=k||(xgCur()||{}).k||'xmas';S.xgSeen=today();save();renderXg();show('xg');xgBgm();refreshXgHome();}
+function xgBgm(){if(cur==='xg')bgm(xgK==='ny'?'xg_ny':'xg_xmas');}
+function renderXg(){const g=xgG(xgK),B=$('xgBody');$('xgTt').textContent=g.n;const on=xgForce()||xgIn(g);
+  const tot=g.pool.reduce((a,x)=>a+x[2],0);
+  B.innerHTML=(xgList().length>1?`<div class="tabs">${xgList().map(x=>`<div class="tab${x.k===g.k?' on':''}" data-k="${x.k}">${x.n}</div>`).join('')}</div>`:'')+`<img class="xgTop ${g.k}" src="img/${g.top}.webp?v=1" alt=""><div class="xgPer">期間限定 ${g.per}${xgForce()&&!xgIn(g)?'（テスト）':''}</div>
+   <div class="gHave"><img src="img/btn42_gem.webp?v=5" alt="">所持 <b>${fmt(S.gem)}</b> 個</div>
+   <div class="xgB">${on?`<div class="btn gold" id="xg1">1回<span class="gC"><img src="img/btn42_gem.webp?v=5" alt="">${XG_COST.one}</span></div><div class="btn red" id="xg10">10連<span class="gC"><img src="img/btn42_gem.webp?v=5" alt="">${XG_COST.ten}</span></div>${S['xgP_'+g.k]?'':'<img class="xgPt" src="img/xg_point.webp?v=1" alt="">'}`:'<div class="btn gray">期間外だにゃ</div>'}</div>
+   <div class="xgRate">10連は<b style="color:#ffd96a">当たり（${g.k==='ny'?'力士・お正月まわし':'限定力士'}）</b>が1つかならず出る</div>
+   <div id="xgRes"></div>
+   <div class="xgLine"><div class="h"><img src="img/xg_paw.webp?v=1" alt="" style="height:4.4cqw;vertical-align:middle"> 出るもの</div></div>
+   <div class="xgDeco">${g.deco.map(d=>`<img src="img/${d}.webp?v=1" alt="">`).join('')}</div>`;
+  const L=B.querySelector('.xgLine');
+  g.pool.forEach(it=>{const e=document.createElement('div');e.className='it';e.appendChild(xgItemEl(it));
+    e.insertAdjacentHTML('beforeend',`<div>${xgItemName(it)}</div><div class="pr">${(it[2]/tot*100).toFixed(it[2]<5?1:0)}%</div>`);L.appendChild(e);});
+  B.querySelectorAll('.tabs .tab').forEach(t=>t.onclick=()=>{xgK=t.dataset.k;sfx('tap');renderXg();xgBgm();});
+  if(on){$('xg1').onclick=()=>xgPull(1);$('xg10').onclick=()=>xgPull(10);}}
+function xgRoll(g){const tot=g.pool.reduce((a,x)=>a+x[2],0);let r=Math.random()*tot;for(const it of g.pool){r-=it[2];if(r<0)return it;}return g.pool[g.pool.length-1];}
+function xgApply(it){const[t,v]=it;let note='',hit=xgHit(it);
+  if(t==='cat'){const r=gain(v);note=r==='new'?'NEW!':r==='star'?'☆UP':'宝石+5';}
+  else if(t==='ksh'){if(!S.kesho)S.kesho=[];if(!S.kesho.includes(v)){S.kesho.push(v);note='NEW!';}else{S.coin+=3000;note='→コイン3000';}}
+  else if(t==='tree'){if(!S.xgTree){S.xgTree=true;note='NEW!';}else{S.gem+=30;note='→宝石30';}}
+  else if(t==='cake'){const ids=(S.team||[]).filter(id=>S.cats[id]);ids.forEach(id=>{const c=S.cats[id];addExp(id,c,{v:100});c.nat=Math.min(100,c.nat+10);});tickHP();S.hp=HP_MAX;note='みんなで食べた';}
+  else if(t==='gem')S.gem+=v;else if(t==='coin')S.coin+=v;
+  else if(t==='np'){if(typeof npInv==='function'){const iv=npInv();for(let k=0;k<v;k++)iv[Math.floor(Math.random()*5)]++;}else S.coin+=300;}
+  return {it,note,hit};}
+async function xgPull(n){if(xgBusy)return;const g=xgG(xgK);const cost=n===10?XG_COST.ten:XG_COST.one;
+  if(!(xgForce()||xgIn(g)))return toast('期間外だにゃ');if(S.gem<cost)return toast('宝石が足りないにゃ');
+  xgBusy=true;try{S.gem-=cost;S['xgP_'+g.k]=1;const out=[];for(let k=0;k<n;k++)out.push(xgRoll(g));
+    if(n===10&&!out.some(xgHit)){const hs=g.pool.filter(xgHit);out[Math.floor(Math.random()*10)]=hs[Math.floor(Math.random()*hs.length)];}
+    const res=out.map(xgApply);S.stats.pulls=(S.stats.pulls||0)+n;save();refreshHUD();
+    const O=$('xgOv');O.innerHTML=`<img class="cap" src="img/${g.cap}.webp?v=1" alt=""><div class="tx">${res.some(r=>r.hit)?'✨ 当たりの予感…！':'なにが出るかにゃ…'}</div>`;O.classList.add('on');sfx('don');
+    await sleep(1700);O.classList.remove('on');
+    renderXg();const R=$('xgRes');R.innerHTML='<div class="xgRes"></div>';const G=R.firstChild;
+    res.forEach((r,k)=>{const e=document.createElement('div');e.className='r'+(r.hit?' hit':'');e.style.animationDelay=(k*60)+'ms';e.appendChild(xgItemEl(r.it));
+      e.insertAdjacentHTML('beforeend',`<div class="t">${xgItemName(r.it)}</div>`+(r.note?`<div class="bd">${r.note}</div>`:''));G.appendChild(e);});
+    if(res.some(r=>r.hit)){jingle('gachaR');const c=res.find(r=>r.it[0]==='cat');toast(c?`✨ ${NAMES[c.it[1]-1]}が来たにゃ！`:'✨ 当たりが出た！');}else sfx('tap');
+    if(res.some(r=>r.it[0]==='cake'))setTimeout(()=>toast('🎂 出場中の3匹が経験+100・なつき度+10、体力満タン！'),1600);
+  }finally{xgBusy=false;}}
+// ホーム：季節ガチャの入口・ツリー
+function refreshXgHome(){const H=$('home');if(!H)return;let b=$('xgBan');const g=xgCur();
+  if(!g){if(b)b.remove();}else{if(!b){b=document.createElement('div');b.id='xgBan';H.appendChild(b);b.onclick=e=>{e.stopPropagation();sfx('tap');openXg(xgCur().k);};}
+    const nw=S.xgSeen!==today();b.innerHTML=`<img src="img/${g.ban}.webp?v=1" alt="${g.n}"><div class="nw">期間限定</div>${nw?'<img class="xgPt" src="img/xg_point.webp?v=1" alt="">':''}`;}
+  let t=$('xgTree');const [m,dd]=xgMD();
+  if(m===12&&dd>=11){if(!t){t=document.createElement('img');t.id='xgTree';t.src='img/xg_tree.webp?v=1';t.alt='';H.insertBefore(t,$('hCat'));}}else if(t)t.remove();}
+// お年玉（1/1〜1/3、1日1回）
+let xgOtoBusy=false;
+async function xgOto(){if(xgOtoBusy||cur!=='home')return;const [m,d]=xgMD();if(!(m===1&&d<=3))return;if(S.xgOto===today())return;
+  if($('modal').classList.contains('on'))return;xgOtoBusy=true;S.xgOto=today();save();
+  const O=$('xgOv');O.innerHTML=`<div class="tx">🎍 お年玉だにゃ！</div><div style="color:#fff;font-size:3.4cqw;margin-top:1cqw">ひとつ えらんでね</div><div class="oto">${[0,1,2].map(i=>`<img src="img/xg_otoshi${i}.webp?v=1" data-i="${i}" alt="">`).join('')}</div><img class="kit" src="img/xg_pinkit.webp?v=1" alt="">`;O.classList.add('on');
+  const P=[['gem',30],['gem',50],['gem',100],['coin',2000],['coin',5000]];
+  O.querySelectorAll('.oto img').forEach(im=>im.onclick=async ev=>{ev.stopPropagation();if(O.dataset.done)return;O.dataset.done=1;
+    O.querySelectorAll('.oto img').forEach(x=>x.classList.add(x===im?'sel':'off'));const r=P[Math.floor(Math.random()*P.length)];
+    if(r[0]==='gem')S.gem+=r[1];else S.coin+=r[1];rlog('お年玉',(r[0]==='gem'?'💎宝石 ':'🪙コイン ')+fmt(r[1]));save();refreshHUD();jingle('gachaR');
+    O.insertAdjacentHTML('beforeend',`<div class="res">${r[0]==='gem'?'💎 宝石':'🪙 コイン'} ${fmt(r[1])}！<br><span style="font-size:3cqw">あけましておめでとうにゃ</span></div><div style="color:#fff;font-size:3cqw;margin-top:2cqw">タップでとじる</div>`);
+    await sleep(700);O.onclick=()=>{O.classList.remove('on');O.onclick=null;delete O.dataset.done;xgOtoBusy=false;};});}
+// 図鑑：限定力士
+function xgZukan(B){const g=document.createElement('div');g.className='grid xgZ';
+  [[101,'クリスマス'],[102,'クリスマス'],[103,'お正月'],[104,'お正月']].forEach(([id,w])=>{const own=!!S.dex[id];const c=document.createElement('div');c.className='cell r'+tierCol(tierOf(id));
+    c.innerHTML=`<span class="no">${id}</span><span class="st">${RARE[tierCol(tierOf(id))]} ★${tierOf(id)}</span>`;c.appendChild(catCard(id,own?'':'sil'));
+    c.insertAdjacentHTML('beforeend',`<div class="lab">${own?nmOf(id):w+'限定'}</div>`);
+    c.onclick=()=>{if(own)openDetail(id);else toast(`${w}ガチャで出会える力士だにゃ`);};g.appendChild(c);});
+  B.insertAdjacentHTML('beforeend',`<div class="sum">限定力士 ${[101,102,103,104].filter(i=>S.dex[i]).length} / 4<br><span class="small">季節のガチャでしか出会えない力士だにゃ</span></div>`);B.appendChild(g);}
+setInterval(()=>{if(cur==='home'){refreshXgHome();xgOto();}},4000);
+
+
+// ================= 立ち合いカットイン =================
+const TC_MI=['tc_mi1','tc_mi2','tc_mi3','tc_mi4'],TC_KU=['tc_ku1','tc_ku2'];let tcPre=false,tcSkip=false;
+function tcPreload(){if(tcPre)return;tcPre=true;[...TC_MI,...TC_KU].forEach(n=>{const im=new Image();im.src=`img/${n}.webp?v=1`;});}
+async function tcWait(ms){const t0=Date.now();while(Date.now()-t0<ms&&!tcSkip&&!(BT&&BT.fast))await sleep(50);}
+function tcShow(img,tx,ku){const C=$('tCut'),I=$('tcImg'),T=$('tcTx'),B=C.querySelector('.tcBand');const re=el=>{el.style.animation='none';void el.offsetWidth;el.style.animation='';};
+  if(img)I.src=`img/${img}.webp?v=1`;T.textContent=tx;C.className='on'+(ku?' ku':'');if(img)re(B);re(T);}
+const tcPick=a=>a[Math.floor(Math.random()*a.length)];
+// 立ち合い前：見合い
+async function tcMiai(){tcSkip=false;tcShow(tcPick(TC_MI),'見合って…',false);sfx('tap');await tcWait(1200);
+  if(!tcSkip){tcShow(null,'はっけよい！',false);sfx('don');await tcWait(700);}$('tCut').className='';}
+// 勝負が決まる前：組み合い
+async function tcKumi(){tcSkip=false;tcShow(tcPick(TC_KU),'のこった！のこった！',true);sfx('don');shake('shake');await tcWait(1300);$('tCut').className='';}
+$('tCut').addEventListener('click',e=>{e.stopPropagation();tcSkip=true;});
 
 </script>
 </body>
